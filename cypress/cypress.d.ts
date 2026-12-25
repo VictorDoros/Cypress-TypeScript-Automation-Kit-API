@@ -5,6 +5,6 @@ declare namespace Cypress {
     env: 'qa' | 'staging' | 'prod'
   }
 
-  // Override Cypress.env to be typed
-  function env<T extends keyof EnvConfig>(key: T): EnvConfig[T]
+  // Override Cypress.expose to be typed
+  function expose<T extends keyof EnvConfig>(key: T): EnvConfig[T]
 }

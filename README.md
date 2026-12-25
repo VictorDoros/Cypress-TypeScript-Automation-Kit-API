@@ -86,19 +86,23 @@ Cypress-API-Kit/
 ## ⚙️ Setup
 
 ### Prerequisites
+
 - **Node.js ≥ 18**
 - **npm ≥ 8**
 
 ### Installation
+
 ```bash
 npm install
 ```
 
 ### Environment
+
 Set your environment before running tests:
+
 ```bash
 # options: qa | staging | prod
-npx cypress run --env env=staging
+npx cypress run --expose env=staging
 ```
 
 > Note: All three environments currently point to the same link.  

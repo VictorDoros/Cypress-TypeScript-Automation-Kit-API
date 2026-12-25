@@ -10,9 +10,9 @@
   "license": "",
   "devDependencies": {
     "@faker-js/faker": "^10.0.0",
-    "@types/node": "^24.5.2",
-    "cypress": "^15.16.0",
-    "cypress-plugin-api": "^2.11.2",
+    "@types/node": "^24.19.5",
+    "cypress": "^16.7.0",
+    "cypress-plugin-api": "^2.12.3",
     "cypress-plugin-steps": "^1.2.1",
     "install": "^0.13.0",
     "npm": "^11.6.1",

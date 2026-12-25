@@ -6,7 +6,7 @@ export default class Environment {
   }
 
   getEnvironment(): string {
-    const env = Cypress.env('env')
+    const env = Cypress.expose('env')
     return this.urls[env]
   }
 }
